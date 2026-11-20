@@ -1,3 +1,8 @@
+using S = pair<int, int>;
+
+S op_min(S a, S b){ return min(a,b);}
+S op_max(S a, S b){ return max(a,b);}
+
 S e_min() {return make_pair(inf, 1);}
 S e_max() {return make_pair(-inf, 1);}
 
