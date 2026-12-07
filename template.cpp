@@ -10,6 +10,7 @@ using ull = unsigned long long;
 #define rrep(i,a,b) for(ll i=a; i>=b; i--)
 #define fore(i,a) for(auto &i:a)
 #define pb push_back
+#define mp(a,b) make_pair(a,b)
 #define _GLIBCXX_DEBUG
 #define All(a) (a).begin(), (a).end()
 #define YN(a) ((a) ? "Yes" : "No")
@@ -25,6 +26,8 @@ using vvvi = vector<vector<vector<int>>>;
 using vll = vector<ll>;
 using vvll = vector<vector<ll>>;
 using vvvll = vector<vector<vector<ll>>>;
+using pii = pair<int, int>;
+using pll = pair<ll, ll>;
 
 template<class T>
 struct Edge {
